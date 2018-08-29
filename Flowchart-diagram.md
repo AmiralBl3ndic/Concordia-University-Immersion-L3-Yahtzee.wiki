@@ -1,0 +1,1 @@
+![Flowchart diagram describing the logic behind the program](https://github.com/AmiralBl3ndic/immersion-yahtzee/blob/master/Yahtzee%20Flowchart.png)
